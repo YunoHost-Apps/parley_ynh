@@ -7,7 +7,7 @@ name = "Parley"
 description.en = "Federated, decentralised chat that speaks plain IRC"
 description.fr = "Chat fédéré et décentralisé qui parle clairement IRC"
 
-version = "0.6.0~ynh1"
+version = "0.6.1~ynh1"
 
 maintainers = ["doesnm"]
 
@@ -56,10 +56,10 @@ ram.runtime = "50M"
     # A binary release, not the source archive: the package installs parleyd and
     # parleyctl as they are and never builds anything. v0.6.0 is the first
     # release that ships them.
-    amd64.url = "https://git.mills.io/prologic/parley/releases/download/v0.6.0/parley_0.6.0_linux_amd64.tar.gz"
-    amd64.sha256 = "0fd41fc115f161e4b02997d8c3d7d0803ac96173fa77a64ee2c364a56fb720e4"
-    arm64.url = "https://git.mills.io/prologic/parley/releases/download/v0.6.0/parley_0.6.0_linux_arm64.tar.gz"
-    arm64.sha256 = "58b6a6d9d21f6ba1f18d567b4ff392e661a59b1caf8406ec2f7e792697ca2c2d"
+    amd64.url = "https://git.mills.io/prologic/parley/releases/download/v0.6.1/parley_0.6.1_linux_amd64.tar.gz"
+    amd64.sha256 = "2ab0878e1fe8c8fc28db095444e1eb3bfc1e85f9cac7b9200848f8bcda6ee302"
+    arm64.url = "https://git.mills.io/prologic/parley/releases/download/v0.6.1/parley_0.6.1_linux_arm64.tar.gz"
+    arm64.sha256 = "a9914e57b3b6e7e5dcc8640f482225255cd53215c599ba5fd58fb6b447b35ad7"
     # The archive is flat (parleyd, parleyctl, LICENSE, README.md at its root),
     # so the helper must not strip a top-level directory that is not there.
     in_subdir = false
